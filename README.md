@@ -1,7 +1,12 @@
 # Flask Template
 
-Flask 기반 프로젝트 템플릿
+Base template for Flask projects.
 
-## 시작
+## Goals
 
-(작성 예정)
+- Flask App Factory
+- Blueprint
+- SQLAlchemy
+- Docker Compose
+- SQLite → PostgreSQL
+- Production Ready
